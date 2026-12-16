@@ -1,0 +1,1058 @@
+[
+ {
+  "id": 1,
+  "file": "inv_01.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Deccan Tools & Machinery",
+   "seller_gstin": "33AWQKD8250R1Z5",
+   "buyer_name": "Mathura Agro Industries",
+   "buyer_gstin": "07UCJKD0248K1ZG",
+   "invoice_number": "INV/26-27/2258",
+   "invoice_date": "2026-08-16",
+   "line_items": [
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 19.0,
+     "rate": 1107.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 20.0,
+     "rate": 405.0
+    },
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 2.0,
+     "rate": 63.0
+    },
+    {
+     "name": "Ball Pen Box of 50",
+     "hsn": "9608",
+     "quantity": 16.0,
+     "rate": 198.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 17.0,
+     "rate": 313.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 20.0,
+     "rate": 109.0
+    }
+   ],
+   "taxable_value": 39928.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 6670.14
+   },
+   "round_off": -0.14,
+   "total": 46598.0,
+   "place_of_supply": "07-Delhi"
+  }
+ },
+ {
+  "id": 2,
+  "file": "inv_02.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Brij Bhoomi Textiles",
+   "seller_gstin": "08BAODP3776C1Z1",
+   "buyer_name": "Lotus Packaging Works",
+   "buyer_gstin": "07XWNPY4271W1ZE",
+   "invoice_number": "INV/26-27/1130",
+   "invoice_date": "2026-07-10",
+   "line_items": [
+    {
+     "name": "Mobile Charger 20W",
+     "hsn": "8504",
+     "quantity": 20.0,
+     "rate": 395.0
+    },
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 14.0,
+     "rate": 125.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 2.0,
+     "rate": 120.0
+    },
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 8.0,
+     "rate": 441.0
+    }
+   ],
+   "taxable_value": 13418.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2098.56
+   },
+   "round_off": 0.44,
+   "total": 15517.0,
+   "place_of_supply": "07-Delhi"
+  }
+ },
+ {
+  "id": 3,
+  "file": "inv_03.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Yamuna Foods LLP",
+   "seller_gstin": "29XSXAF5025A1ZZ",
+   "buyer_name": "Radhey Enterprises",
+   "buyer_gstin": "07DIOSU0419M1ZH",
+   "invoice_number": "SI-03231",
+   "invoice_date": "2026-05-21",
+   "line_items": [
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 3.0,
+     "rate": 1873.0
+    },
+    {
+     "name": "Mobile Charger 20W",
+     "hsn": "8504",
+     "quantity": 17.0,
+     "rate": 762.0
+    },
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 17.0,
+     "rate": 879.0
+    },
+    {
+     "name": "Cotton Bedsheet Set",
+     "hsn": "6302",
+     "quantity": 10.0,
+     "rate": 897.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 11.0,
+     "rate": 294.0
+    }
+   ],
+   "taxable_value": 45720.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 6532.32
+   },
+   "round_off": -0.32,
+   "total": 52252.0,
+   "place_of_supply": "07-Delhi"
+  }
+ },
+ {
+  "id": 4,
+  "file": "inv_04.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Yamuna Foods LLP",
+   "seller_gstin": "29DVIHD1909R1ZG",
+   "buyer_name": "Ganga Solar Solutions",
+   "buyer_gstin": "29AXWSH4714N1ZH",
+   "invoice_number": "SI-06458",
+   "invoice_date": "2026-07-22",
+   "line_items": [
+    {
+     "name": "Ceramic Tiles Box",
+     "hsn": "6907",
+     "quantity": 11.0,
+     "rate": 562.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 5.0,
+     "rate": 169.0
+    },
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 12.0,
+     "rate": 1040.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 17.0,
+     "rate": 240.0
+    },
+    {
+     "name": "Wooden Study Table",
+     "hsn": "9403",
+     "quantity": 1.0,
+     "rate": 4673.0
+    },
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 1.0,
+     "rate": 272.0
+    }
+   ],
+   "taxable_value": 28532.0,
+   "tax": {
+    "cgst": 2494.42,
+    "sgst": 2494.42,
+    "igst": 0.0
+   },
+   "round_off": 0.16,
+   "total": 33521.0,
+   "place_of_supply": "29-Karnataka"
+  }
+ },
+ {
+  "id": 5,
+  "file": "inv_05.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Taj City Distributors",
+   "seller_gstin": "29CGHDM8533W1ZS",
+   "buyer_name": "Himalaya Organics Pvt Ltd",
+   "buyer_gstin": "08XBURH9444Q1ZS",
+   "invoice_number": "SI-09773",
+   "invoice_date": "2026-04-25",
+   "line_items": [
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 4.0,
+     "rate": 163.0
+    },
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 11.0,
+     "rate": 1776.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 7.0,
+     "rate": 224.0
+    },
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 19.0,
+     "rate": 990.0
+    },
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 10.0,
+     "rate": 67.0
+    },
+    {
+     "name": "Mobile Charger 20W",
+     "hsn": "8504",
+     "quantity": 11.0,
+     "rate": 802.0
+    }
+   ],
+   "taxable_value": 50058.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5207.88
+   },
+   "round_off": 0.12,
+   "total": 55266.0,
+   "place_of_supply": "08-Rajasthan"
+  }
+ },
+ {
+  "id": 6,
+  "file": "inv_06.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Radhey Enterprises",
+   "seller_gstin": "27DBWHH9777B1ZE",
+   "buyer_name": "Shree Ganesh Traders",
+   "buyer_gstin": "27GHYWC3044K1ZG",
+   "invoice_number": "SI-01745",
+   "invoice_date": "2026-08-13",
+   "line_items": [
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 1.0,
+     "rate": 436.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 7.0,
+     "rate": 286.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 10.0,
+     "rate": 171.0
+    }
+   ],
+   "taxable_value": 4148.0,
+   "tax": {
+    "cgst": 300.18,
+    "sgst": 300.18,
+    "igst": 0.0
+   },
+   "round_off": -0.36,
+   "total": 4748.0,
+   "place_of_supply": "27-Maharashtra"
+  }
+ },
+ {
+  "id": 7,
+  "file": "inv_07.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Deccan Tools & Machinery",
+   "seller_gstin": "33BPTQA8270V1ZU",
+   "buyer_name": "Ganga Solar Solutions",
+   "buyer_gstin": "33XQXYQ2205C1ZU",
+   "invoice_number": "INV/26-27/0186",
+   "invoice_date": "2026-04-13",
+   "line_items": [
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 6.0,
+     "rate": 1630.0
+    },
+    {
+     "name": "Ceramic Tiles Box",
+     "hsn": "6907",
+     "quantity": 17.0,
+     "rate": 558.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 7.0,
+     "rate": 322.0
+    }
+   ],
+   "taxable_value": 21520.0,
+   "tax": {
+    "cgst": 1775.4,
+    "sgst": 1775.4,
+    "igst": 0.0
+   },
+   "round_off": 0.2,
+   "total": 25071.0,
+   "place_of_supply": "33-Tamil Nadu"
+  }
+ },
+ {
+  "id": 8,
+  "file": "inv_08.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Narmada Home Furnishings",
+   "seller_gstin": "08PROWG4527H1ZT",
+   "buyer_name": "Mathura Agro Industries",
+   "buyer_gstin": "29JCCUJ8917J1ZO",
+   "invoice_number": "SI-02085",
+   "invoice_date": "2026-07-22",
+   "line_items": [
+    {
+     "name": "Cotton Bedsheet Set",
+     "hsn": "6302",
+     "quantity": 5.0,
+     "rate": 897.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 19.0,
+     "rate": 104.0
+    }
+   ],
+   "taxable_value": 6461.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 579.93
+   },
+   "round_off": 0.07,
+   "total": 7041.0,
+   "place_of_supply": "29-Karnataka"
+  }
+ },
+ {
+  "id": 9,
+  "file": "inv_09.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Mathura Agro Industries",
+   "seller_gstin": "07MNDPZ1647N1Z0",
+   "buyer_name": "Yamuna Foods LLP",
+   "buyer_gstin": "07AELHF3305K1Z3",
+   "invoice_number": "INV/26-27/2279",
+   "invoice_date": "2026-05-04",
+   "line_items": [
+    {
+     "name": "Mobile Charger 20W",
+     "hsn": "8504",
+     "quantity": 3.0,
+     "rate": 332.0
+    },
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 7.0,
+     "rate": 85.0
+    },
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 19.0,
+     "rate": 1059.0
+    },
+    {
+     "name": "Wooden Study Table",
+     "hsn": "9403",
+     "quantity": 16.0,
+     "rate": 4817.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 17.0,
+     "rate": 102.0
+    },
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 19.0,
+     "rate": 1745.0
+    }
+   ],
+   "taxable_value": 133673.0,
+   "tax": {
+    "cgst": 9254.01,
+    "sgst": 9254.01,
+    "igst": 0.0
+   },
+   "round_off": -0.02,
+   "total": 152181.0,
+   "place_of_supply": "07-Delhi"
+  }
+ },
+ {
+  "id": 10,
+  "file": "inv_10.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Taj City Distributors",
+   "seller_gstin": "24PSNAN7791F1ZO",
+   "buyer_name": "Mathura Agro Industries",
+   "buyer_gstin": "07ZUZTE4708W1ZI",
+   "invoice_number": "INV/26-27/1035",
+   "invoice_date": "2026-08-17",
+   "line_items": [
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 7.0,
+     "rate": 918.0
+    },
+    {
+     "name": "Ball Pen Box of 50",
+     "hsn": "9608",
+     "quantity": 17.0,
+     "rate": 279.0
+    },
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 12.0,
+     "rate": 94.0
+    },
+    {
+     "name": "Ceramic Tiles Box",
+     "hsn": "6907",
+     "quantity": 19.0,
+     "rate": 649.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 13.0,
+     "rate": 302.0
+    }
+   ],
+   "taxable_value": 28554.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 6020.56
+   },
+   "round_off": 0.44,
+   "total": 34575.0,
+   "place_of_supply": "07-Delhi"
+  }
+ },
+ {
+  "id": 11,
+  "file": "inv_11.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Himalaya Organics Pvt Ltd",
+   "seller_gstin": "27CVJZM8102R1ZB",
+   "buyer_name": "Brij Bhoomi Textiles",
+   "buyer_gstin": "27ESCYG8917C1ZA",
+   "invoice_number": "INV/26-27/6734",
+   "invoice_date": "2026-05-22",
+   "line_items": [
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 9.0,
+     "rate": 1065.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 4.0,
+     "rate": 299.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 10.0,
+     "rate": 138.0
+    },
+    {
+     "name": "Mobile Charger 20W",
+     "hsn": "8504",
+     "quantity": 20.0,
+     "rate": 415.0
+    },
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 12.0,
+     "rate": 1334.0
+    }
+   ],
+   "taxable_value": 36469.0,
+   "tax": {
+    "cgst": 2801.97,
+    "sgst": 2801.97,
+    "igst": 0.0
+   },
+   "round_off": 0.06,
+   "total": 42073.0,
+   "place_of_supply": "27-Maharashtra"
+  }
+ },
+ {
+  "id": 12,
+  "file": "inv_12.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Himalaya Organics Pvt Ltd",
+   "seller_gstin": "27YMJEP8516R1Z1",
+   "buyer_name": "Sunrise Electronics",
+   "buyer_gstin": "27HCEAX2700Z1ZA",
+   "invoice_number": "B2856/2026",
+   "invoice_date": "2026-07-03",
+   "line_items": [
+    {
+     "name": "Cotton Bedsheet Set",
+     "hsn": "6302",
+     "quantity": 19.0,
+     "rate": 551.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 5.0,
+     "rate": 276.0
+    },
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 14.0,
+     "rate": 1406.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 13.0,
+     "rate": 148.0
+    },
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 4.0,
+     "rate": 1677.0
+    },
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 20.0,
+     "rate": 1358.0
+    }
+   ],
+   "taxable_value": 67325.0,
+   "tax": {
+    "cgst": 3243.11,
+    "sgst": 3243.11,
+    "igst": 0.0
+   },
+   "round_off": -0.22,
+   "total": 73811.0,
+   "place_of_supply": "27-Maharashtra"
+  }
+ },
+ {
+  "id": 13,
+  "file": "inv_13.pdf",
+  "type": "pdf",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Deccan Tools & Machinery",
+   "seller_gstin": "29AIPQB2763L1ZR",
+   "buyer_name": "Yamuna Foods LLP",
+   "buyer_gstin": "33IYTFR3494W1Z9",
+   "invoice_number": "INV/26-27/1154",
+   "invoice_date": "2026-11-07",
+   "line_items": [
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 13.0,
+     "rate": 461.0
+    },
+    {
+     "name": "Ball Pen Box of 50",
+     "hsn": "9608",
+     "quantity": 2.0,
+     "rate": 248.0
+    },
+    {
+     "name": "Cotton Bedsheet Set",
+     "hsn": "6302",
+     "quantity": 8.0,
+     "rate": 582.0
+    }
+   ],
+   "taxable_value": 11145.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1011.48
+   },
+   "round_off": -0.48,
+   "total": 12156.0,
+   "place_of_supply": "33-Tamil Nadu"
+  }
+ },
+ {
+  "id": 14,
+  "file": "inv_14.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Kaveri Stationers",
+   "seller_gstin": "08TSGXJ3729B1Z0",
+   "buyer_name": "Shree Ganesh Traders",
+   "buyer_gstin": "08TMMNC3855S1ZV",
+   "invoice_number": "INV/26-27/7498",
+   "invoice_date": "2026-10-04",
+   "line_items": [
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 15.0,
+     "rate": 1750.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 16.0,
+     "rate": 122.0
+    },
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 14.0,
+     "rate": 390.0
+    },
+    {
+     "name": "Ceramic Tiles Box",
+     "hsn": "6907",
+     "quantity": 16.0,
+     "rate": 605.0
+    },
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 1.0,
+     "rate": 87.0
+    }
+   ],
+   "taxable_value": 43429.0,
+   "tax": {
+    "cgst": 4226.2,
+    "sgst": 4226.2,
+    "igst": 0.0
+   },
+   "round_off": -0.4,
+   "total": 51881.0,
+   "place_of_supply": "08-Rajasthan"
+  }
+ },
+ {
+  "id": 15,
+  "file": "inv_15.pdf",
+  "type": "pdf",
+  "expected_flags": [
+   "tax_type_mismatch"
+  ],
+  "truth": {
+   "seller_name": "Lotus Packaging Works",
+   "seller_gstin": "09IQGGB6950N1ZQ",
+   "buyer_name": "Radhey Enterprises",
+   "buyer_gstin": "09HLOGO4109Q1ZN",
+   "invoice_number": "INV/26-27/6411",
+   "invoice_date": "2026-07-12",
+   "line_items": [
+    {
+     "name": "Ceramic Tiles Box",
+     "hsn": "6907",
+     "quantity": 19.0,
+     "rate": 813.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 16.0,
+     "rate": 367.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 20.0,
+     "rate": 91.0
+    },
+    {
+     "name": "Laptop Bag",
+     "hsn": "4202",
+     "quantity": 19.0,
+     "rate": 924.0
+    },
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 14.0,
+     "rate": 1907.0
+    },
+    {
+     "name": "Ball Pen Box of 50",
+     "hsn": "9608",
+     "quantity": 14.0,
+     "rate": 278.0
+    }
+   ],
+   "taxable_value": 71285.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 10671.74
+   },
+   "round_off": 0.26,
+   "total": 81957.0,
+   "place_of_supply": "09-Uttar Pradesh"
+  }
+ },
+ {
+  "id": 16,
+  "file": "inv_16.jpg",
+  "type": "photo",
+  "expected_flags": [
+   "gstin_checksum"
+  ],
+  "truth": {
+   "seller_name": "Narmada Home Furnishings",
+   "seller_gstin": "27EPIJW3268X1ZA",
+   "buyer_name": "Yamuna Foods LLP",
+   "buyer_gstin": "24ALFGI3533V1Z5",
+   "invoice_number": "SI-01475",
+   "invoice_date": "2026-11-08",
+   "line_items": [
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 16.0,
+     "rate": 64.0
+    },
+    {
+     "name": "Hand Soap 500ml",
+     "hsn": "3401",
+     "quantity": 15.0,
+     "rate": 157.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 16.0,
+     "rate": 330.0
+    },
+    {
+     "name": "Ceramic Tiles Box",
+     "hsn": "6907",
+     "quantity": 17.0,
+     "rate": 904.0
+    },
+    {
+     "name": "Steel Water Bottle 1L",
+     "hsn": "7323",
+     "quantity": 20.0,
+     "rate": 337.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 19.0,
+     "rate": 283.0
+    }
+   ],
+   "taxable_value": 36144.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 7254.26
+   },
+   "round_off": -0.26,
+   "total": 43398.0,
+   "place_of_supply": "24-Gujarat"
+  }
+ },
+ {
+  "id": 17,
+  "file": "inv_17.pdf",
+  "type": "pdf",
+  "expected_flags": [
+   "total_mismatch"
+  ],
+  "truth": {
+   "seller_name": "Sunrise Electronics",
+   "seller_gstin": "29UVRWW5443R1Z7",
+   "buyer_name": "Pragati Office Supplies",
+   "buyer_gstin": "08TMBZQ2191O1ZH",
+   "invoice_number": "INV/26-27/4584",
+   "invoice_date": "2026-05-07",
+   "line_items": [
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 4.0,
+     "rate": 257.0
+    },
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 9.0,
+     "rate": 2182.0
+    }
+   ],
+   "taxable_value": 20666.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1105.26
+   },
+   "round_off": -0.26,
+   "total": 22021.0,
+   "place_of_supply": "08-Rajasthan"
+  }
+ },
+ {
+  "id": 18,
+  "file": "inv_18.jpg",
+  "type": "photo",
+  "expected_flags": [
+   "gstin_format"
+  ],
+  "truth": {
+   "seller_name": "Yamuna Foods LLP",
+   "seller_gstin": "29TFTCS7761M1ZD",
+   "buyer_name": "Mathura Agro Industries",
+   "buyer_gstin": "08BXLEP3923K1",
+   "invoice_number": "SI-07995",
+   "invoice_date": "2026-06-05",
+   "line_items": [
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 8.0,
+     "rate": 368.0
+    },
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 6.0,
+     "rate": 470.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 17.0,
+     "rate": 312.0
+    }
+   ],
+   "taxable_value": 11068.0,
+   "tax": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1504.8
+   },
+   "round_off": 0.2,
+   "total": 12573.0,
+   "place_of_supply": "08-Rajasthan"
+  }
+ },
+ {
+  "id": 19,
+  "file": "inv_19.pdf",
+  "type": "pdf",
+  "expected_flags": [
+   "total_mismatch"
+  ],
+  "truth": {
+   "seller_name": "Mathura Agro Industries",
+   "seller_gstin": "09FCQKE4864D1ZK",
+   "buyer_name": "Pragati Office Supplies",
+   "buyer_gstin": "09MPENK4481J1ZC",
+   "invoice_number": "INV/26-27/7350",
+   "invoice_date": "2026-07-07",
+   "line_items": [
+    {
+     "name": "Mobile Charger 20W",
+     "hsn": "8504",
+     "quantity": 8.0,
+     "rate": 601.0
+    },
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 13.0,
+     "rate": 339.0
+    },
+    {
+     "name": "Solar Lantern",
+     "hsn": "8513",
+     "quantity": 10.0,
+     "rate": 1431.0
+    }
+   ],
+   "taxable_value": 23525.0,
+   "tax": {
+    "cgst": 1555.74,
+    "sgst": 1555.74,
+    "igst": 0.0
+   },
+   "round_off": -0.48,
+   "total": 26736.0,
+   "place_of_supply": "09-Uttar Pradesh"
+  }
+ },
+ {
+  "id": 20,
+  "file": "inv_20.jpg",
+  "type": "photo",
+  "expected_flags": [],
+  "truth": {
+   "seller_name": "Pragati Office Supplies",
+   "seller_gstin": "09MKRCK4043H1ZB",
+   "buyer_name": "Himalaya Organics Pvt Ltd",
+   "buyer_gstin": "09ECXVX2385G1Z7",
+   "invoice_number": "INV/26-27/5629",
+   "invoice_date": "2026-08-12",
+   "line_items": [
+    {
+     "name": "LED Bulb 9W",
+     "hsn": "8539",
+     "quantity": 14.0,
+     "rate": 126.0
+    },
+    {
+     "name": "Basmati Rice 25kg",
+     "hsn": "1006",
+     "quantity": 17.0,
+     "rate": 1682.0
+    },
+    {
+     "name": "Ball Pen Box of 50",
+     "hsn": "9608",
+     "quantity": 10.0,
+     "rate": 254.0
+    },
+    {
+     "name": "Notebook Pack of 12",
+     "hsn": "4820",
+     "quantity": 2.0,
+     "rate": 354.0
+    },
+    {
+     "name": "Plastic Storage Bin",
+     "hsn": "3923",
+     "quantity": 5.0,
+     "rate": 191.0
+    },
+    {
+     "name": "A4 Paper Ream",
+     "hsn": "4802",
+     "quantity": 20.0,
+     "rate": 315.0
+    }
+   ],
+   "taxable_value": 40861.0,
+   "tax": {
+    "cgst": 1479.52,
+    "sgst": 1479.52,
+    "igst": 0.0
+   },
+   "round_off": -0.04,
+   "total": 43820.0,
+   "place_of_supply": "09-Uttar Pradesh"
+  }
+ }
+]

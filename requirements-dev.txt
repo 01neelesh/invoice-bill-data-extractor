@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest==8.4.2
+httpx
+reportlab
+pymupdf
+pillow
+numpy
