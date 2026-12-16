@@ -46,11 +46,20 @@ Manual invoice entry for GST accounting is slow and error-prone, while naive OCR
 
 ## 4. Screenshots
 
-> **Note:** Screenshots below are placeholders to be captured from the local running app (`http://localhost:8000`) for final demo/submission packaging.
+### Verified Invoice View (`samples/inv_01.pdf`)
+![Verified invoice view showing PDF preview, extracted line items, totals, and all deterministic checks passed](docs/screenshots/Verified%20Invoice.png)
 
-- **[Placeholder — Verified Invoice View]:** Upload `samples/inv_01.pdf` showing the PDF preview on the left, extracted header/line-item/summary tables, green `Verified` badge, and `All checks passed`.
-- **[Placeholder — Error Flagged View]:** Upload `samples/inv_17.pdf` showing the red `Needs review (error)` badge, highlighted `Total` field, and `total_mismatch` explanation.
-- **[Placeholder — Simulated Photo / GSTIN Defect View]:** Upload `samples/inv_16.jpg` showing the rotated/compressed photo preview and `gstin_checksum` error flag.
+*Clean PDF extraction (`inv_01.pdf`) showing the side-by-side document preview, 6 extracted line items, IGST + round-off reconciliation (`46,598.00`), and the green `All deterministic checks passed` validation summary.*
+
+### Error Flagged View (`samples/inv_17.pdf`)
+![Error flagged view showing Needs review error badge, red highlighted Total, and total mismatch diagnostic](docs/screenshots/Error%20flagged%20view.png)
+
+*Arithmetic mismatch (`inv_17.pdf`) where Gemini preserves the printed total (`22,021.00`) and the deterministic validator routes the invoice to `Needs review (error)`, highlights `Total` in red, and reports the exact `+250.00` discrepancy (`21,771.00` expected).*
+
+### Simulated Photo & GSTIN Defect View (`samples/inv_16.jpg`)
+![Simulated phone photo view showing Seller GSTIN highlighted in red and mod-36 check-digit error](docs/screenshots/GSTIN%20Defect%20View.png)
+
+*Simulated phone photo (`inv_16.jpg`) showing perspective warp/blur preview alongside the flagged `Seller GSTIN` (`27EPIJW3268X1ZA`) failing the base-36 mod-36 check-digit test.*
 
 ---
 
