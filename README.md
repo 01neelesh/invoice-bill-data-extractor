@@ -1,8 +1,25 @@
-# Invoice & Bill Data Extractor
+# INVOICE / INTELLIGENCE ENGINE
 
-An Indian GST invoice extraction and deterministic verification web application. Upload a PDF or phone photo of an invoice to extract structured JSON using Google Gemini multimodal vision, validate GSTINs and financial arithmetic independently in Python, review flagged discrepancies in a two-pane UI, and export clean rows to CSV or Excel.
+<p align="center">
+  <strong>READ THE DOCUMENT. VERIFY THE NUMBERS. KEEP A HUMAN IN THE LOOP.</strong>
+</p>
 
-> **Project status:** Working MVP / assignment prototype. Not production-ready (no authentication, rate limiting, or persistent storage; see [Known Limitations & Future Improvements](#19-known-limitations--future-improvements)).
+<p align="center">
+  <code>GEMINI MULTIMODAL</code> · <code>FASTAPI</code> · <code>PYDANTIC</code> · <code>DECIMAL VALIDATION</code>
+</p>
+
+**Invoice & Bill Data Extractor** is a working MVP that turns invoice PDFs and photos into structured data, then checks the extracted values with deterministic Python rules. Gemini reads the document; Python independently validates GSTIN structure and financial arithmetic; uncertain or inconsistent results are surfaced for human review.
+
+> **Project status:** Working MVP / assignment prototype. Not production-ready. No authentication, rate limiting, or persistent storage. This tool is not a GST compliance certification system and does not replace professional review.
+
+**What makes this build interesting**
+- Multimodal document extraction through the official Google GenAI SDK.
+- A strict Pydantic schema keeps extraction output structured.
+- GSTIN and invoice arithmetic checks run independently of the model.
+- `Decimal` arithmetic avoids binary floating-point surprises.
+- CSV and Excel exports include spreadsheet-formula injection protection.
+
+**Quick navigation:** [Problem & design](#2-problem-statement--objective) · [Features](#3-key-features) · [Screenshots](#4-screenshots) · [Workflow](#5-application-workflow) · [Architecture](#6-architecture--technology-stack) · [Validation](#9-gstin-validation--invoice-arithmetic-reconciliation) · [Limitations](#19-known-limitations--future-improvements)
 
 ---
 
